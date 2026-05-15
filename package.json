@@ -1,0 +1,13 @@
+{
+  "name": "js-practice-claude-mentorship",
+  "version": "1.0.0",
+  "description": "",
+  "main": "chalk.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
